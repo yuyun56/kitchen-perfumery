@@ -7,7 +7,7 @@ from the publicly listed notes (blackcurrant and pear; iris, jasmine
 and orange blossom; praline, vanilla, patchouli and tonka bean) —
 not the proprietary formula. Every ingredient is given in grams,
 the amounts sum to a mixable 10.0 g, and the text closes with one
-patch-test safety note.
+patch-test safety note at the end.
 """
 
 import os
